@@ -1,0 +1,90 @@
+nav{
+    background-color:#333;
+    padding:1em;
+    text-align:center;
+}
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+}
+nav li{
+    display:inline-block;
+    margin-right:20px;
+}
+nav a{
+    color:#fff3cd;
+    text-decoration:none;
+    transition:color 0.2s ease;
+}
+nav a:hover {
+    color: #ccc2a4;
+}
+h2{
+    background-color: tomato;
+    font-size:36px;
+    text-decoration:none;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    color:brown;
+}
+p{
+    text-align:center;
+    padding:36px;
+    font-family:Arial,sans-serif;
+    color:grey;
+}
+ form{
+     padding:20px;
+     margin:40px auto;
+     width:50%;
+     border:1px solid;
+     border-radius:10px;
+     box-shadow:0 0 10px rgba(0,0,0,0.1);
+ }
+ label{
+     display:block;
+     margin-bottom:10px;
+ }
+ input, text area{
+     width: 100%;
+     height:40px;
+     margin-bottom:20px;
+     padding:10px;
+     border:1px solid;
+ }
+ textarea{
+     height:100px;
+ }
+ input[type="submit"]{
+     background-color:grey;
+     color:white;
+     border:none;
+     cursor:pointer;
+ }
+ input[type="submit"]:hover{
+     background-color:white;
+ }
+table{
+    border-collapse:collapse;
+    width:100%;
+}
+th,td{
+    border:1px solid #add;
+    padding:10px;
+    text-align:left;
+}
+th{
+    background-color:red;
+}
+tr:hover{
+    background-color:#ddd;
+}
+iframe{
+border:none;
+width:100%;
+height:450px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
